@@ -1,0 +1,23 @@
+:root {
+  --primary: #0135a3;
+  --primary-light: #016dc6;
+  --secondary: #e0201d;
+  --accent: #f7cb03;
+  --background: #f4f7fb;
+  --surface: #ffffff;
+  --surface-alt: #eef3fb;
+  --border: #d7e1ef;
+  --text: #10223d;
+  --text-muted: #5e6c84;
+  --hover: rgba(1, 53, 163, 0.08);
+  --success: #1f9d55;
+  --warning: #d97706;
+  --danger: #d64545;
+  --info: #016dc6;
+  --shadow-sm: 0 1px 2px rgba(16, 34, 61, 0.06);
+  --shadow-md: 0 12px 30px rgba(16, 34, 61, 0.12);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --font-sans: "Inter", "Segoe UI", "IBM Plex Sans", system-ui, sans-serif;
+}

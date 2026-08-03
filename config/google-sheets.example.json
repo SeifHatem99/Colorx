@@ -1,0 +1,9 @@
+{
+  "webAppUrl": "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec",
+  "accessToken": "STORE_IN_APPS_SCRIPT_PROPERTIES_NOT_SOURCE",
+  "spreadsheetId": "YOUR_SPREADSHEET_ID",
+  "connectionTimeout": 10000,
+  "autoSyncEnabled": false,
+  "mockModeEnabled": true,
+  "developmentMode": true
+}

@@ -1,0 +1,10 @@
+{
+  "appName": "Clorox Procurement Portal",
+  "module": "Procurement Orders Tracker",
+  "version": "0.1.0",
+  "developmentMode": true,
+  "mockModeEnabled": true,
+  "branding": {
+    "logo": "assets/Clorox_1200x1200.svg"
+  }
+}
